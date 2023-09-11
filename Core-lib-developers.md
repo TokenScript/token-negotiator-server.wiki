@@ -15,7 +15,7 @@ To build this npm package `npm run build`
 to publish this package.
 
 1. Build
-4. run `npm publish --access=public`
+4. run `npm publish --access=private`
 
 **Contributing**
 
